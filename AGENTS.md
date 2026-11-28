@@ -1,10 +1,12 @@
-# Hệ thống ôn thi Tốt nghiệp 1
+# Hệ thống ôn thi Tốt nghiệp 1 & Tốt nghiệp 2
 
-- Slide là nguồn học thuật ưu tiên; đề cương xác định câu hỏi phải ôn. Thông tư 09/2020 chỉ dùng cho câu hỏi liên quan trực tiếp.
-- Tra cứu `python tools/study.py` trước khi mở PDF; không nạp toàn bộ tài liệu trong mỗi phiên.
-- Mọi khẳng định về tài liệu cần trang PDF và đoạn chứng cứ thực sự hỗ trợ. Mapping `UNVERIFIED_CANDIDATE` chỉ là gợi ý tìm kiếm.
-- Nếu chứng cứ thiếu, công thức/hình nghi vấn, hoặc dữ liệu chưa kiểm chứng: mở đúng trang PDF để đối chiếu; nếu vẫn thiếu, nói rõ chưa xác minh.
-- Không bịa nội dung, câu hỏi, công thức hoặc số trang. Phân biệt `SLIDE_GROUNDED`, `DERIVED`, `EXTERNAL`, `UNVERIFIED`.
-- Trước khi sửa kho tri thức, chạy `audit` và kiểm tra SHA nguồn. Sau khi sửa truy xuất, chạy test và `eval`.
-- Khi giải bài, giữ nguyên dữ kiện và quy ước đề; ghi riêng chỗ nghi sai, không tự thay số.
-- Quy trình trả lời và sáu chế độ học: [docs/STUDY_AGENT_PROTOCOL.md](docs/STUDY_AGENT_PROTOCOL.md). Chỉ nạp khi cần trả lời hoặc hướng dẫn học.
+- **Nguồn tài liệu học thuật**: Cấu trúc theo đề thi mẫu mới nhất gồm 4 phần cho Tốt nghiệp 1 (Access Control, IDS/IPS/Snort, Malware, ECC) và 4 câu cho Tốt nghiệp 2 (2 câu lý thuyết + 2 câu bài tập thực hành phân tích mã nguồn và vá lỗi).
+- **Tài liệu học phần Tốt nghiệp 1**: Nằm trong thư mục `TN1_Co_So_An_Toan_Thong_Tin_va_Mat_Ma/`.
+- **Tài liệu học phần Tốt nghiệp 2**: Nằm trong thư mục `TN2_An_Toan_Ung_Dung/`.
+- **Lời dặn dò thi, bài tập và bản ghi âm trích xuất**: Nằm trong `TN2_An_Toan_Ung_Dung/Loi_Dan_Co_Giao_va_Transcript/`.
+- **Nguyên tắc giải bài**: Không bịa nội dung, công thức hoặc số trang. Mọi bài tập thực hành khai thác lỗ hổng web phải viết theo đúng 4 bước chuẩn barem điểm của giảng viên:
+  1. Mô tả hoạt động (Client -> Server).
+  2. Phân tích lỗ hổng và chỉ rõ dòng code lỗi.
+  3. Kịch bản khai thác chi tiết (Thăm dò -> PoC -> Tấn công thực tế chiếm phiên/trích xuất DB).
+  4. Chỉnh sửa mã nguồn an toàn tuyệt đối (Prepared Statements, htmlspecialchars, BCRYPT, Anti-CSRF Token).
+- **Repo GitHub chính thức**: https://github.com/Minhlike/TN1-TN2.git
