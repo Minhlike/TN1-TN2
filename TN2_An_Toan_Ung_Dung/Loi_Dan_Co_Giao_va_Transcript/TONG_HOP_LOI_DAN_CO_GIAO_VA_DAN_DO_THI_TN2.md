@@ -136,3 +136,18 @@ flowchart LR
      - Mệnh đề `OR 1=1` có tác dụng gì? (Tạo điều kiện luôn đúng để lấy toàn bộ dữ liệu).
      - Dấu `-- ` có tác dụng gì? (Chú thích/vô hiệu hóa toàn bộ phần câu lệnh SQL gốc phía sau).
    - Việc giải thích chi tiết như vậy giúp người chấm thấy rõ sinh viên thực sự hiểu bản chất kỹ thuật chứ không phải học thuộc lòng máy móc.
+
+---
+
+## 4. Buổi chữa xây dựng ứng dụng an toàn ngày 04/12/2026
+
+Nguồn: [transcript tự động](Transcripts/buoi_chua_bai_xay_dung_ung_dung_an_toan.md), cần đối chiếu video vì nhận dạng có thể sai; hình đề và thang điểm nằm trong `Keyframes/buoi_chua_bai_xay_dung_ung_dung_an_toan/`. Mốc thời gian tính từ đầu video.
+
+- **Phạm vi [00:01, 35:40, 49:00]:** phần xây dựng chức năng trị giá 3 điểm; cô chữa chi tiết chức năng thêm sản phẩm, sau đó hướng dẫn ngắn hơn với sửa sản phẩm và tìm kiếm sản phẩm. Ba đề dùng các thông số CSDL, vai trò và biến phiên riêng, cần đọc theo từng đề.
+- **Thang điểm bài thêm [10:55–12:40]:** khởi tạo phiên 0,25; kiểm tra vai trò 0,25; kết nối CSDL đúng cú pháp 0,25 và đúng tham số 0,25; truy vấn danh mục 0,25; hiển thị danh mục 0,25; lấy dữ liệu form 0,25; INSERT 0,5; điều hướng 0,25; biện pháp chống SQL injection, XSS, CSRF 0,5. Cô nói làm được thành phần nào được chấm thành phần đó; không cần chờ hoàn chỉnh cả bài mới có điểm.
+- **Cách trình bày [14:19–14:56, 16:36–17:57]:** đọc kỹ cái đề đã cho và chỉ ra vị trí thêm/sửa; chép lại phần giao diện sẵn có không được điểm cho phần đã cho. Kiểm tra chính xác tên vai trò, biến phiên, cơ sở dữ liệu và các trường. Ví dụ sửa phải nạp đúng sản phẩm, giữ mã sản phẩm khi gửi cập nhật và mã hóa dữ liệu hiển thị [40:25, 46:20].
+- **Chỗ dễ nhầm ở bài tìm kiếm [52:13–53:11]:** bảng kết quả yêu cầu cột loại sản phẩm, nhưng lược đồ trên slide không có trường loại. Cô dặn vẫn giữ cột đó, có thể để trống hoặc ghi giá trị giả định; không tự bỏ cột vì không truy vấn được. Trong ứng dụng thực tế cần xác nhận lược đồ trước khi gán loại.
+- **Nhiệm vụ sau buổi học [62:37–63:18]:** cô nói đã chữa ba bài, trong đó một bài chưa được giao và hai bài đã giao. Sinh viên có bài chưa đúng sửa lại và gửi thêm vào đúng nhóm lớp tương ứng với bài, ghi rõ là bài sửa; không xóa bài cũ. Người đã làm đúng thì không cần sửa lại.
+- **Tuần sau [64:02–64:24]:** sẽ có bài tập và một buổi chữa; cô dự kiến chủ yếu đưa định hướng và không đi sâu từng câu lệnh như bài đầu. Đoạn ghi âm này không xác định ngày giờ học hoặc hạn nộp cụ thể, nên không tự suy ra lịch.
+
+Lời giải minh họa và mã thực hành: [bài giải xây dựng ứng dụng an toàn](../Bai_Tap_va_Loi_Giai/BAI_TAP_XAY_DUNG_UNG_DUNG_AN_TOAN_CHUAN_CO_CHUA.md).
